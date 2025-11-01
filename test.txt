@@ -1,0 +1,4 @@
+Hello, Hash Functions! 🌟
+Это тестовый файл для проверки различных хэш-функций.
+Мы проверим CRC32, MD5, SHA1, SHA256, MurmurHash, xxHash, BLAKE2 и SipHash.
+Приятного тестирования! 🚀

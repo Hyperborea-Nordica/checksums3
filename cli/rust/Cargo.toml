@@ -1,0 +1,36 @@
+[package]
+name = "cli-murmur-rust"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+blake2 = "0.10"
+murmurhash32 = "0.3"
+hex = "0.4"
+rand = "0.8"
+siphasher = "1.0"
+twox-hash = "1.6"
+
+[[bin]]
+name = "murmur1"
+path = "src/bin/murmur1.rs"
+
+[[bin]]
+name = "murmur2"
+path = "src/bin/murmur2.rs"
+
+[[bin]]
+name = "murmur3"
+path = "src/bin/murmur3.rs"
+
+[[bin]]
+name = "xxhash"
+path = "src/bin/xxhash.rs"
+
+[[bin]]
+name = "blake2"
+path = "src/bin/blake2.rs"
+
+[[bin]]
+name = "siphash"
+path = "src/bin/siphash.rs"
